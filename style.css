@@ -1,0 +1,28 @@
+body {
+    background-color: lightgrey;
+    margin: 0;
+}
+h1 {
+    color: black;
+    text-align: center;
+}
+p {
+    color: grey;
+    text-align: center;
+}
+.card {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    padding: 16px;
+    border-radius: 20px;
+    justify-content: center;
+}
+.card img {
+    display: block;
+    width: 100%;
+    border-radius: 10px;
+    margin: auto;
+}
+
