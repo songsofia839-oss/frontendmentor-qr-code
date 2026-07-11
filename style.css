@@ -1,14 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
 body {
-    background-color: lightgrey;
-    margin: 0;
+    background-color: #D5E1EF;
+    height: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 h1 {
-    color: black;
+    color: #1F314F;
     text-align: center;
+    font-family: 'Outfit';
 }
 p {
-    color: grey;
+    color: #68778D;
     text-align: center;
+    font-family: 'Outfit';
 }
 .card {
     background-color: white;
